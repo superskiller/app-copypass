@@ -1,0 +1,26 @@
+{
+  "name": "@skillpass/app-copypass",
+  "version": "2.9.2",
+  "description": "Dual-Mode Smart Copy/Move & Capacity Planner module for SkillPass Space",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/superskiller/app-copypass.git"
+  },
+  "license": "MIT OR Apache-2.0"
+}

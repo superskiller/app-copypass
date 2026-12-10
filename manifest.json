@@ -1,0 +1,13 @@
+{
+  "id": "app-copypass",
+  "kind": "app",
+  "name": "CopyPass",
+  "version": "2.9.2",
+  "runtimeMode": "native_bundled",
+  "commerceKind": "none",
+  "firstParty": true,
+  "mobileSupported": true,
+  "webSupported": false,
+  "author": "SuperSkiller.com ZRt.",
+  "permissions": ["vfs:read", "vfs:write", "transfer:run", "vault:catalog"]
+}
