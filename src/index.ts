@@ -1,17 +1,14 @@
-export interface CopyPassModulePreset {
-  id: string;
-  labelHu: string;
-  labelEn: string;
-  mode: "copy" | "move";
-  verifyAfterCopy: boolean;
-  conflictPolicy: "overwrite" | "overwrite_newer" | "skip" | "rename";
-  skipHiddenSystem: boolean;
-}
+import type { CopyPassModulePreset } from "./types.js";
+
+export * from "./types.js";
+export * from "./capacityPlanner.js";
+export * from "./osIntent.js";
 
 export const COPYPASS_MANIFEST = {
   id: "app-copypass",
   passName: "CopyPass",
-  version: "2.9.2",
+  nativeAppId: "copypass",
+  version: "2.10.0",
   centralHubUrl: "https://github.com/superskiller/skillpass-space",
   permissions: ["vfs:read", "vfs:write", "transfer:run", "vault:catalog"],
   supportsPopout: true,
